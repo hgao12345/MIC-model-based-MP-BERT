@@ -1,1 +1,1 @@
-Two models for MIC prediction are available at https://doi.org/10.5072/zenodo.472941.
+Two models for MIC prediction are available at https://sandbox.zenodo.org/records/472941
