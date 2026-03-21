@@ -1,1 +1,13 @@
-
+python mpbert_regress.py 
+--config_path /data1/liutuoyu/bert/networks/finetune_task/config_1024.yaml 
+--load_checkpoint_url /data2/gaohan/final_grain_process/03-MIC-regress/log10_from_data1_ug_ml/coli_log10_MIC/fold/fold_${n}_2/saved_models/Best_Model_Num_36.ckpt 
+--do_predict True 
+--description regress 
+--device_id ${device_id} 
+--vocab_file /data1/liutuoyu/bert/networks/finetune_task/vocab_v2.txt 
+--data_url ${data_url} 
+--output_url . 
+--return_sequence False 
+--return_csv True 
+1> ./logs/log.log 
+2> ./logs/sys.log
